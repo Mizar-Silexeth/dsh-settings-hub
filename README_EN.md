@@ -1,26 +1,26 @@
 # ⚙️ dsh-settings-hub
 
-> **DSH 显眼设置中心** —— 官方设置入口太隐蔽？左下角一个大按钮，一键打开设置浮层。
+> **A prominent settings center for DSH** — can't find the official settings entry? One big button in the sidebar footer opens a full-screen settings overlay.
 
-[English](README_EN.md) | 中文
+[English](README_EN.md) | [中文](README.md)
 
 ![License](https://img.shields.io/github/license/windy-0-0/dsh-settings-hub?style=flat-square)
 
-## 为什么
+## Why
 
-DSH 的官方设置面板没有公开的打开 API，且入口（侧栏底部小齿轮）在窄栏时极不显眼。本插件在侧栏底部放一个**大按钮**，点击弹出**设置中心浮层**——把已装插件的配置与状态集中在一屏：
+DSH's official settings panel has no public open API, and its entry (a small gear at the bottom of the sidebar) is easy to miss in the collapsed state. This plugin places a **large button** in the sidebar footer that opens a **settings hub overlay** — every installed plugin's configuration and status on one screen:
 
-- 🛡 **用量守卫**（dsh-usage-guard）：余额 / 本机账本 / 官方用量 / 对账时间 / 异常告警
-- 🔑 **平台 token**：浮层内直接粘贴保存（精确对账凭据）
-- 💰 **费用计量**（dsh-cost-meter）：实时速度 / 每轮费用 / 会话累计的使用指引
+- 🛡 **Usage guard** (dsh-usage-guard): balance / local ledger / official usage / reconciliation time / anomaly alerts
+- 🔑 **Platform token**: paste and save directly inside the overlay (credential for exact reconciliation)
+- 💰 **Cost meter** (dsh-cost-meter): live speed / per-turn cost / session-total usage guidance
 
-纯 Client、零 host 依赖、零网络请求（复用既有插件 API）。
+Pure client-side, zero host dependencies, zero extra network requests (reuses existing plugin APIs).
 
-## 安装
+## Install
 
 ```bash
 npm install dsh-settings-hub
-# 加入 profile bundles 重启；或 dsh-super-injector 热装配（dev_inject_plugin）
+# add to profile bundles and restart; or hot-assemble with dsh-super-injector (dev_inject_plugin)
 ```
 
 ## License

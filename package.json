@@ -1,6 +1,6 @@
 {
   "name": "dsh-settings-hub",
-  "version": "0.1.0",
+  "version": "0.2.2",
   "description": "DSH 显眼设置中心：侧栏底部大按钮 + 浮层（用量守卫配置/守卫状态/费用汇总）",
   "private": true,
   "type": "module",
@@ -17,14 +17,16 @@
   "peerDependencies": {
     "@deepseek-ai/dsh-client-ui-slots": ">=0.0.1-rc <2",
     "react": "^18.2.0",
-    "react-dom": "^18.2.0"
+    "react-dom": "^18.2.0",
+    "cordis": ">=4.0.0-rc <5"
   },
   "devDependencies": {
     "@types/node": "^24.13.3",
     "@types/react": "~18.3.1",
     "@types/react-dom": "~18.3.1",
     "tsdown": "^0.22.14",
-    "typescript": "^5.9.0"
+    "typescript": "^5.9.0",
+    "cordis": "4.0.0-rc.8"
   },
   "scripts": {
     "build": "tsc -p tsconfig.json",

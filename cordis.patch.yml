@@ -1,0 +1,4 @@
+# Mounts dsh-settings-hub into the profile that installed it.
+- insert:
+    - id: settings-hub
+      name: "dsh-settings-hub"

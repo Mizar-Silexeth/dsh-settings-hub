@@ -4,7 +4,7 @@
 
 [English](README_EN.md) | 中文
 
-![License](https://img.shields.io/github/license/windy-0-0/dsh-settings-hub?style=flat-square)
+![License](https://img.shields.io/github/license/Mizar-Silexeth/dsh-settings-hub?style=flat-square)
 
 ## 为什么
 

@@ -20,7 +20,7 @@ Pure client-side, zero host dependencies, zero extra network requests (reuses ex
 ## Install
 
 ```bash
-npm install dsh-settings-hub
+dsh plugin --profile web add github:Mizar-Silexeth/dsh-settings-hub
 # add the package to your profile bundles and restart DSH
 ```
 

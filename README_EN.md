@@ -21,7 +21,7 @@ Pure client-side, zero host dependencies, zero extra network requests (reuses ex
 
 ```bash
 npm install dsh-settings-hub
-# add to profile bundles and restart; or hot-assemble with dsh-super-injector (dev_inject_plugin)
+# add to profile bundles and restart; or hot-assemble with plugin-injector (inject-plugin)
 ```
 
 ## License

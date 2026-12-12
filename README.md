@@ -22,7 +22,7 @@ DSH 的官方设置面板没有公开的打开 API，且入口（侧栏底部小
 ```bash
 # 官方安装路径（npm 上的同名包不是本项目，请勿用它安装）
 dsh plugin --profile web add github:Mizar-Silexeth/dsh-settings-hub
-# 加入 profile bundles 重启；或 dsh-super-injector 热装配（dev_inject_plugin）
+# 加入 profile bundles 重启；或 plugin-injector 热装配（inject-plugin）
 ```
 
 ## License

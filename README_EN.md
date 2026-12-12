@@ -11,6 +11,7 @@
 DSH's official settings panel has no public open API, and its entry (a small gear at the bottom of the sidebar) is easy to miss in the collapsed state. This plugin places a **large button** in the sidebar footer that opens a **settings hub overlay** — every installed plugin's configuration and status on one screen:
 
 - 🛡 **Usage guard** (dsh-usage-guard): balance / local ledger / official usage / reconciliation time / anomaly alerts
+- ⏳ **Peak avoidance gate** (dsh-peak-gate): a new "Peak avoidance" section in the official settings sidebar plus a shortcut card in the settings hub — one-click disable/enable, peak-window and parked-request status, and restoring the floating badge dismissed with "×"
 - 🔑 **Platform token**: paste and save directly inside the overlay (credential for exact reconciliation)
 - 💰 **Cost meter** (dsh-cost-meter): live speed / per-turn cost / session-total usage guidance
 

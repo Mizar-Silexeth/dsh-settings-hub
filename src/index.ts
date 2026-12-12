@@ -6,11 +6,14 @@ import { homedir } from 'node:os'
 import { join, dirname } from 'node:path'
 
 export const name = 'dsh-settings-hub'
+/** 声明式硬依赖：webServer 就绪前不激活（bundle 装配早于服务时 ctx.get 拿空，路由静默丢失） */
+export const inject = ['webServer']
 
 const REPORT_FILE = join(process.env.DSH_HOME || join(homedir(), '.dsh'), 'settings-hub', 'selftest.json')
 
 export function apply(ctx: any): void {
-  const webServer = ctx.get('webServer')
+  // ctx.webServer 由模块级 inject 保证可用
+  const webServer = ctx.webServer
   if (webServer && typeof webServer.register === 'function') {
     ctx.effect(() => {
       const dispose = webServer.register({
